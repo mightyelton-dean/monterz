@@ -1,66 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ready to Talk All Night 💕</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>You Made My Day 💕</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <div class="night-sky">
-        <div class="stars"></div>
-        <div class="moon"></div>
+      <div class="stars"></div>
+      <div class="moon"></div>
     </div>
 
     <div class="container">
-        <div class="message-card">
-            <div class="heart-animation">
-                <div class="heart"></div>
-                <div class="heart"></div>
-                <div class="heart"></div>
-            </div>
-            
-            <h1 class="main-title">Hey Beautiful ✨</h1>
-            
-            <div class="message-content">
-                <p class="typing-text" id="mainMessage"></p>
-                
-                <div class="interactive-section">
-                    <div class="time-display">
-                        <span class="clock" id="currentTime"></span>
-                        <p class="time-text">It's late, but I'm wide awake thinking about you</p>
-                    </div>
-                    
-                    <div class="question-box">
-                        <h3>Would you mind if I stayed up all night talking to you? 🌙</h3>
-                        <p class="sub-text">I'd love to get to know you better...</p>
-                        
-                        <div class="buttons">
-                            <button class="yes-btn" onclick="showYesResponse()">I'd love that 💖</button>
-                            <button class="maybe-btn" onclick="showMaybeResponse()">Tell me more 😊</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="message-card">
+        <div class="heart-animation">
+          <div class="heart"></div>
+          <div class="heart"></div>
+          <div class="heart"></div>
         </div>
-        
-        <div class="response-section" id="responseSection" style="display: none;">
-            <div class="response-card">
-                <h2 id="responseTitle"></h2>
-                <p id="responseText"></p>
-                <div class="floating-hearts" id="floatingHearts"></div>
-            </div>
+
+        <h1 class="main-title">Hey Montezlewis ✨</h1>
+        <div class="special-message">
+          <h2 style="color: #ffb6c1; margin-bottom: 10px">
+            Your Good Morning Text
+          </h2>
+          <p
+            style="
+              font-size: 1.2em;
+              color: #fff;
+              background: rgba(255, 255, 255, 0.07);
+              padding: 12px 18px;
+              border-radius: 12px;
+              box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            "
+          >
+            When I woke up and saw your good morning text, it instantly made my
+            whole day brighter. It means so much to me to know you were thinking
+            of me. That simple message put the biggest smile on my face and
+            reminded me how lucky I am to have someone as wonderful as you in my
+            life. Thank you, Montezlewis, for making my morning (and every day)
+            so special. 💖
+          </p>
         </div>
+        <div class="message-content">
+          <p class="typing-text" id="mainMessage"></p>
+          <div class="interactive-section">
+            <div class="time-display">
+              <span class="clock" id="currentTime"></span>
+              <p class="time-text">
+                I'm thinking about you right now, and I just want you to know
+                how much you mean to me.
+              </p>
+            </div>
+
+            <div class="question-box">
+              <h3>Can I tell you more about how special you are to me?</h3>
+              <p class="sub-text">I'd love to get to know you even better...</p>
+
+              <div class="buttons">
+                <button class="yes-btn" onclick="showYesResponse()">
+                  I'd love that 💖
+                </button>
+                <button class="maybe-btn" onclick="showMaybeResponse()">
+                  Tell me more 😊
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="response-section" id="responseSection" style="display: none">
+        <div class="response-card">
+          <h2 id="responseTitle"></h2>
+          <p id="responseText"></p>
+          <div class="floating-hearts" id="floatingHearts"></div>
+        </div>
+      </div>
     </div>
 
     <div class="floating-elements">
-        <div class="floating-heart" style="--delay: 0s; --duration: 3s;"></div>
-        <div class="floating-heart" style="--delay: 1s; --duration: 4s;"></div>
-        <div class="floating-heart" style="--delay: 2s; --duration: 3.5s;"></div>
-        <div class="floating-heart" style="--delay: 0.5s; --duration: 4.5s;"></div>
-        <div class="floating-heart" style="--delay: 1.5s; --duration: 3.2s;"></div>
+      <div class="floating-heart" style="--delay: 0s; --duration: 3s"></div>
+      <div class="floating-heart" style="--delay: 1s; --duration: 4s"></div>
+      <div class="floating-heart" style="--delay: 2s; --duration: 3.5s"></div>
+      <div class="floating-heart" style="--delay: 0.5s; --duration: 4.5s"></div>
+      <div class="floating-heart" style="--delay: 1.5s; --duration: 3.2s"></div>
     </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
